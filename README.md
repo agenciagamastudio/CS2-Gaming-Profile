@@ -24,7 +24,7 @@ Script que abre o CS2 e desliga a segunda tela enquanto você joga.
 1. Baixe o arquivo e coloque numa pasta.
 2. No Windows, em **Configurações > Sistema > Tela**, marque como principal a tela em que você joga.
 3. Dê dois cliques no `CS2-Gaming-Profile.bat`. Use-o no lugar do atalho do CS2.
-4. Não feche a janela do script no X. Ela se encerra com você depois que o jogo fecha.
+4. Não feche a janela do script no X. Depois que o jogo fechar, aperte uma tecla nela para sair.
 
 O Windows pode exibir um aviso por ser um arquivo baixado da internet. Leia o código antes de executar.
 
