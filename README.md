@@ -12,6 +12,8 @@ Script que abre o CS2 e desliga a segunda tela enquanto você joga.
 
 ## O que ele faz
 
+<p align="center"><img src="assets/icone-tela.png" width="160" alt="Segunda tela desligada"> <img src="assets/icone-desempenho.png" width="160" alt="Alto desempenho"> <img src="assets/icone-restaurar.png" width="160" alt="Restaurar ao sair"></p>
+
 - Abre o CS2 pela Steam e aumenta a prioridade do jogo.
 - Ativa o plano de energia Alto Desempenho, se existir no PC.
 - Com o CS2 em foco, mantém só a tela principal ligada. No Alt+Tab, religa as outras.
