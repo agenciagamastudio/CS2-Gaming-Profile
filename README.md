@@ -1,3 +1,5 @@
+![CS2 Gaming Profile](assets/banner.png)
+
 # CS2 Gaming Profile
 
 ![Windows 10](https://img.shields.io/badge/Windows-10-222222)
